@@ -1,0 +1,6 @@
+{
+  "name": "module-theme-nextjs",
+  "version": "1.0.0",
+  "framework": "nextjs",
+  "requires": ["content"]
+}
